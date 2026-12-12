@@ -1,0 +1,26 @@
+name: Order a twins edition
+description: Request a typeset twins edition of a public-domain title
+title: "ORDER: "
+labels: ["status: queued"]
+body:
+  - type: input
+    id: book
+    attributes:
+      label: Book (PG id or title)
+    validations:
+      required: true
+  - type: input
+    id: email
+    attributes:
+      label: Delivery email
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      options: ["PDF + EPUB", "PDF only", "EPUB only"]
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (optional)
